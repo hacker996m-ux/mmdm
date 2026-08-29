@@ -1,0 +1,4 @@
+rubika
+requests
+flask
+gtts
